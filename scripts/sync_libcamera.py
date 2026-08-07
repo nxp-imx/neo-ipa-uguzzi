@@ -62,11 +62,12 @@ FILES = [
     ("src/ipa/nxp/cam_helper/md_parser_ox.cpp", "cam_helper"),
 
     # params/stats helpers
-    ("src/ipa/libipa/v4l2_params.h", "utils/libipa"),
     ("src/ipa/libipa/v4l2_params.cpp", "utils/libipa"),
+    ("src/ipa/libipa/v4l2_params.h", "utils/libipa"),
+    ("src/ipa/libipa/v4l2_stats.cpp", "utils/libipa"),
+    ("src/ipa/libipa/v4l2_stats.h", "utils/libipa"),
     ("src/ipa/nxp/neo/params.cpp", "utils"),
     ("src/ipa/nxp/neo/params.h", "utils"),
-    ("src/ipa/nxp/neo/stats.cpp", "utils"),
     ("src/ipa/nxp/neo/stats.h", "utils"),
 
     # gen-version.h

@@ -6,8 +6,8 @@
  * Author: Jacopo Mondi <jacopo.mondi@ideasonboard.com>
  */
 
-#ifndef _UAPI_V4L2_ISP_H_
-#define _UAPI_V4L2_ISP_H_
+#ifndef _V4L2_ISP_H_
+#define _V4L2_ISP_H_
 
 #include <linux/stddef.h>
 #include <linux/types.h>
@@ -66,6 +66,12 @@ enum v4l2_isp_version {
  * The @type field is an ISP driver-specific value that identifies the block
  * type. The @size field specifies the size of the block, including this
  * header.
+ *
+ * The @flags field is a bitmask of per-block flags. If a block is used for
+ * configuration parameters this field can be a combination of
+ * V4L2_ISP_PARAMS_FL_* and driver-specific flags. If a block is used
+ * for statistics this fields is used to report optional
+ * driver-specific flags, if any.
  */
 struct v4l2_isp_block_header {
 	__u16 type;
@@ -76,24 +82,10 @@ struct v4l2_isp_block_header {
 /**
  * v4l2_isp_params_block_header - V4L2 extensible parameters block header
  *
- * This structure represents the common part of all the ISP configuration blocks
- * and is identical to :c:type:`v4l2_isp_block_header`.
- *
- * The @flags field is a bitmask of per-block flags V4L2_ISP_PARAMS_FL_* and
- * driver-specific flags specified by the driver header.
+ * Compatibility with existing users of v4l2_isp_params_block_header
+ * which pre-date the introduction of v4l2_isp_block_header.
  */
 #define v4l2_isp_params_block_header v4l2_isp_block_header
-
-/**
- * v4l2_isp_stats_block_header - V4L2 extensible statistics block header
- *
- * This structure represents the common part of all the ISP statistics blocks
- * and is identical to :c:type:`v4l2_isp_block_header`.
- *
- * The @flags field is a bitmask of driver-specific flags specified by the
- * driver header, as there is no generic flags for statistics.
- */
-#define v4l2_isp_stats_block_header v4l2_isp_block_header
 
 /**
  * struct v4l2_isp_buffer - V4L2 extensible buffer
@@ -106,14 +98,13 @@ struct v4l2_isp_block_header {
  * block-specific structure which contains a :c:type:`v4l2_isp_block_header`
  * entry as first member.
  *
- * For a parameters block, userspace populates the @data buffer with
- * configuration parameters for the blocks that it intends to configure.
- * As a consequence, the data buffer effective size changes according to the
- * number of ISP blocks that userspace intends to configure and is set by
- * userspace in the @data_size field.
+ * When used for ISP parameters, userspace populates the @data buffer with
+ * configuration parameters for the blocks that it intends to configure. As a
+ * consequence, the data buffer effective size changes according to the number
+ * of ISP blocks that userspace intends to configure.
  *
- * For a statistics block, behavior is the same as for parameters, except that
- * buffer is filled by the ISP driver.
+ * When used to report ISP statistics, the driver populates the @data buffer
+ * with statistics for each supported measurement block.
  *
  * The buffer is versioned by the @version field to allow modifying
  * and extending its definition. The writer shall populate the @version field
@@ -134,21 +125,11 @@ struct v4l2_isp_buffer {
 };
 
 /**
- * v4l2_isp_params_buffer - V4L2 extensible parameters configuration
+ * v4l2_isp_params_buffer - V4L2 extensible parameters compatibility
  *
- * This structure contains the configuration parameters of the ISP algorithms,
- * serialized into a data buffer. It is identical to
- * :c:type:`v4l2_isp_buffer`.
+ * Compatibility with existing users of v4l2_isp_params_buffer which
+ * pre-date the introduction of v4l2_isp_buffer.
  */
 #define v4l2_isp_params_buffer v4l2_isp_buffer
 
-/**
- * v4l2_isp_stats_buffer - V4L2 extensible statistics buffer
- *
- * This structure contains the statistics data from the ISP hardware,
- * serialized into a data buffer. It is identical to
- * :c:type:`v4l2_isp_buffer`.
- */
-#define v4l2_isp_stats_buffer v4l2_isp_buffer
-
-#endif /* _UAPI_V4L2_ISP_H_ */
+#endif /* _V4L2_ISP_H_ */
