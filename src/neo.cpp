@@ -1029,15 +1029,11 @@ void IPANxpNeo::prepareUguzziStats(unsigned int channel, const NxpNeoStats *stat
 {
 	auto rgbirStats = stats->block<BlockStatsType::MRgbIr>();
 	auto histStats = stats->block<BlockStatsType::MHist>();
-	prepareUguzziAecHistograms(channel,
-				   rgbirStats.stats(),
-				   histStats.stats());
+	prepareUguzziAecHistograms(channel, rgbirStats, histStats);
 
 	auto ctempRegStats = stats->block<BlockStatsType::RCTemp>();
 	auto ctempMemStats = stats->block<BlockStatsType::MCTemp>();
-	prepareUguzziAwbStats(channel,
-			      ctempRegStats.stats(),
-			      ctempMemStats.stats());
+	prepareUguzziAwbStats(channel, ctempRegStats, ctempMemStats);
 
 	auto drcMemStats = stats->block<BlockStatsType::MDrc>();
 	agblbceStats_[channel].global_hist_roi0 =
@@ -1048,8 +1044,7 @@ void IPANxpNeo::prepareUguzziStats(unsigned int channel, const NxpNeoStats *stat
 		drcMemStats->drc_local_sum;
 
 	auto afStats = stats->block<BlockStatsType::RAf>();
-	prepareUguzziAfStats(channel, afStats.stats(),
-			     drcMemStats.stats());
+	prepareUguzziAfStats(channel, afStats, drcMemStats);
 
 	statsDataPkg_.channel[channel].stats_type = HW_STATS;
 	statsDataPkg_.channel[channel].valid = 1;
