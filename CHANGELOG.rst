@@ -3,6 +3,33 @@
 Change Log
 ==========
 
+Release lf-6.18.54_2.2.0 (December 2026)
+========================================
+
+Associated versions
+-------------------
+
+* IPA release: lf-6.18.54_2.2.0
+* IPA version: UGUZZI_IPA_v0.2.7
+* libcamera release: lf-6.18.54_2.2.0
+* libcamera version: v0.7.2
+* uGuzzi version: 2025. 7.24[1]
+* Tuning Tool version: 0.95.07
+* libuguzzi.so sha256sum: 1d7f7721b74e52563bdebc088de63169f2a15771fd899bde7d2e640a20791318
+* libuguzzi_connect.so sha256sum: 8cf435a34b31647f661564c07563beabf1ec41c533b8d2698bbeb5aac590655d
+
+Changed
+-------
+
+* Use libcamera V4L2Stats helpers instead of customized NxpNeoStats classes
+* Remove NxpNeoStats block stats() accessor
+* Disable AWB processing for Ir context in RGBIr dual mode
+
+Fixed
+-----
+
+* Fix ox05b1s DTP for improper WB processing in RGBIr dual mode
+
 Release lf-6.18.37_2.1.0 (September 2026)
 =========================================
 
