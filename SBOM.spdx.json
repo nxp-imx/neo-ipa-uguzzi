@@ -1,0 +1,99 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-11-16T03:42:18Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "neo-ipa-uguzzi-lf-6.18.54-2.2.0",
+  "dataLicense": "CC0-1.0",
+  "hasExtractedLicensingInfos": [
+    {
+      "name": "LA_OPT_NXP_Software_License v64.2 May 2026 clause 2.3",
+      "licenseId": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
+      "extractedText": "LA_OPT_NXP_Software_License v64.2 May 2026\nIMPORTANT.  Read the following NXP Software License Agreement (\"Agreement\") completely. By selecting the \"I Accept\" button at the end of this page, or by downloading, installing, or using the Licensed Software, you indicate that you accept the terms of the Agreement, and you acknowledge that you have the authority, for yourself or on behalf of your company, to bind your company to these terms. You may then download or install the file. In the event of a conflict between the terms of this Agreement and any license terms and conditions for NXP’s proprietary software embedded anywhere in the Licensed Software file, the terms of this Agreement shall control.  If a separate license agreement for the Licensed Software has been signed by you and NXP, then that agreement shall govern your use of the Licensed Software and shall supersede this Agreement.\n\nNXP SOFTWARE LICENSE AGREEMENT\nThis is a legal agreement between your employer, of which you are an authorized representative, or, if you have no employer, you as an individual (\"you\" or \"Licensee\"), and NXP USA, Inc., if Licensee is located within the United States or NXP Semiconductors Netherlands B.V., if Licensee if located outside of the United States (“NXP”).  It concerns your rights to use the software provided to you in binary or source code form and any accompanying written materials (the \"Licensed Software\"). The Licensed Software may include any updates or error corrections or documentation relating to the Licensed Software provided to you by NXP under this Agreement. In consideration for NXP allowing you to access the Licensed Software, you are agreeing to be bound by the terms of this Agreement. If you do not agree to all of the terms of this Agreement, do not download or install the Licensed Software. If you change your mind later, stop using the Licensed Software and delete all copies of the Licensed Software in your possession or control. Any copies of the Licensed Software that you have already distributed, where permitted, and do not destroy will continue to be governed by this Agreement. Your prior use will also continue to be governed by this Agreement.\n1.       DEFINITIONS\n1.1.         \"Affiliate\" means, with respect to a party, any corporation or other legal entity that now or hereafter Controls, is Controlled by or is under common Control with such party; where \"Control\" means the direct or indirect ownership of greater than fifty percent (50%) of the shares or similar interests entitled to vote for the election of directors or other persons performing similar functions. An entity is considered an Affiliate only so long as such Control exists.\n1.2\t\"Authorized System\" means either (i) Licensee’s hardware product which incorporates an NXP Product or (ii) Licensee’s software program which is used exclusively in connection with an NXP Product and with which the Licensed Software will be integrated.      \n1.3.\t\"Derivative Work\" means a work based upon one or more pre-existing works.  A work consisting of editorial revisions, annotations, elaborations, or other modifications which, as a whole, represent an original work of authorship, is a Derivative Work.         \n1.4\t\"Intellectual Property Rights\" means any and all rights under statute, common law or equity in and under copyrights, trade secrets, and patents (including utility models), and analogous rights throughout the world, including any applications for and the right to apply for, any of the foregoing.\n1.5\t\"NXP Product\" means a hardware product (e.g. a microprocessor, microcontroller, sensor or digital signal processor) and/or services (e.g. cloud platform services) supplied directly or indirectly from NXP or an NXP Affiliate, unless there is a product specified in the Software Content Register, in which case this definition is limited to such product.\n1.6      \"Software Content Register\" means the documentation which may accompany the Licensed Software which identifies the contents of the L
+    }
+  ],
+  "documentNamespace": "https://nxp.com/spdx/a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+      "name": "neo-ipa-uguzzi",
+      "versionInfo": "lf-6.18.54-2.2.0",
+      "licenseConcluded": "(LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570)",
+      "licenseDeclared": "(LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570)",
+      "downloadLocation": "https://github.com/nxp-imx/neo-ipa-uguzzi -b lf-6.18.54-2.2.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-712cef45-6faf-4543-aa05-e3f6a41417cf",
+      "name": "libcamera",
+      "versionInfo": "0.7.2",
+      "licenseConcluded": "LGPL-2.1-or-later",
+      "licenseDeclared": "GPL-2.0-or-later",
+      "homepage": "https://libcamera.org/",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: libcamera",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-467cfcf9-d869-4f7a-85af-d068072d173a",
+      "name": "libuguzzi",
+      "versionInfo": "R2025072401-",
+      "licenseConcluded": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
+      "licenseDeclared": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: libuguzzi",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-467d9d27-8276-4581-b263-4d15096c9385",
+      "name": "libuguzzi-headers",
+      "versionInfo": "R2025072401-",
+      "licenseConcluded": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
+      "licenseDeclared": "LicenseRef-47ff9297-42cd-4de8-97c1-e27ff1033570",
+      "downloadLocation": "https://nxp1.sharepoint.com/:u:/r/teams/ext795/Shared%20Documents/from_MMS_SW2_SW9/MMS_Releases/SW8/NXP_NEO_B_Release_SW8.SW.MS57_20260319.7z?csf=1&web=1&e=kLn2nm",
+      "originator": "Organization: libuguzzi-headers",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-467cfcf9-d869-4f7a-85af-d068072d173a"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-467d9d27-8276-4581-b263-4d15096c9385"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-712cef45-6faf-4543-aa05-e3f6a41417cf"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-a58084e1-eca8-4d8b-ae3f-d6ab4b53804f",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-712cef45-6faf-4543-aa05-e3f6a41417cf"
+    }
+  ]
+}
